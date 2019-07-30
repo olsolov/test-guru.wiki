@@ -1,1 +1,1 @@
-![ER_test_guru(2)](https://user-images.githubusercontent.com/37259484/62131234-6e569880-b2e3-11e9-8d3a-1e50de1ac0e7.png)
+![ER_test_guru(1)](https://user-images.githubusercontent.com/37259484/62131425-dad19780-b2e3-11e9-821b-cc598cb4f7db.png)
